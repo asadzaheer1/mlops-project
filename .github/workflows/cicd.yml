@@ -43,7 +43,7 @@ jobs:
       - name: Create dummy model for build
         run: |
           mkdir -p models
-          python -c "import torch; torch.save({}, 'models/model.pt')"
+          python -c "open('models/model.pt', 'wb').write(b'dummy')"
 
       - name: Build Docker image
         uses: docker/build-push-action@v5
