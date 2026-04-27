@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+mlruns/
+data/
+models/*.pt
+!models/.gitkeep
+*.log
+.DS_Store
+.vscode/
+.idea/
